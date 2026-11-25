@@ -34,7 +34,7 @@ Web-App ----------+----------------------->  Google Apps Script  -->  Google-Tab
 
 1. Im Safari auf die Anzeige gehen, Kurzbefehl „Job speichern“ starten.
 2. Der Kurzbefehl schickt Link und Text mit dem Schlüssel ans Apps Script.
-3. Das Skript prüft den Schlüssel, sucht Dubletten, legt die Zeile an und speichert den Text im Tab „Anzeigen“.
+3. Das Skript prüft den Schlüssel und ob der Job bereits gespeichert ist. Wenn nicht, legt es die Zeile an. Dann speichert es den Text im Tab „Anzeigen“.
 4. Die App zeigt die Anzeige gegliedert, zieht Skills heraus und sucht Ansprechperson und Gehalt.
 
 ## Tests

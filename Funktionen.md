@@ -15,7 +15,7 @@ Firma, Stelle, Ort, Gehalt, Weg oder Portal, Notizen, mehrere Gespräche mit Dat
 
 ## Stellenanzeige speichern
 
-Der iOS-Kurzbefehl „Job speichern“ übernimmt den vollen Text einer Anzeige aus Safari oder LinkedIn in die Tabelle. Er legt den Job an, falls es ihn noch nicht gibt, und warnt bei Dubletten.
+Der iOS-Kurzbefehl „Job speichern“ übernimmt den vollen Text einer Anzeige aus Safari oder LinkedIn in die Tabelle. Er legt den Job an, falls es ihn noch nicht gibt, und warnt, falls der Job bereits gespeichert ist.
 
 ## Anzeige gegliedert lesen
 

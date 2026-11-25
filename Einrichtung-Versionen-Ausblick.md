@@ -24,7 +24,7 @@ Meilensteine:
 | 1.6.37 | Sofort speichern, auch ohne Netz |
 | 1.6.38 | Schneller Start aus dem Gerätespeicher |
 | 1.6.41 | Nachfassen, Termine, Statistik, Gesprächsvorbereitung |
-| 1.6.42 | Dubletten-Warnung |
+| 1.6.42 | Warnung, wenn ein Job bereits gespeichert ist |
 | 1.6.44 | Skill-Lücken bearbeiten |
 | 1.6.47 | ATS-Bewertung mit Apple Intelligence |
 | 1.6.50 | Mail-Hinweis sofort beim Öffnen |

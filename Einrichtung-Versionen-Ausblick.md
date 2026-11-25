@@ -29,6 +29,7 @@ Meilensteine:
 | 1.6.47 | ATS-Bewertung mit Apple Intelligence |
 | 1.6.50 | Mail-Hinweis sofort beim Öffnen |
 | 1.6.52 bis 1.6.54 | Ansprechperson und Gehalt oben in der Anzeige |
+| 1.6.55 | Demo zeigt Ansprechperson und Gehalt |
 
 ## Entwicklung
 

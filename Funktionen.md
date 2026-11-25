@@ -29,6 +29,8 @@ Ganz oben stehen die Skills aus der Anzeige. Ein Haken zeigt, was in deinem Prof
 
 Unter den Skills steht, wenn die Anzeige oder deine Notizen es hergeben, die Ansprechperson mit Rolle, E-Mail, Telefon und einem Knopf zu LinkedIn. Eine genannte Gehaltsspanne steht groß daneben, nur als „Gehalt“ mit den Zahlen. Steht nichts davon da, fehlt der Block ganz.
 
+<img src="https://raw.githubusercontent.com/lobi1994/Job-Tracker/main/docs/contact-iphone.jpg" width="240" alt="Ansprechperson und Gehalt in der Demo">
+
 ## Passung des Lebenslaufs (ATS-Wert)
 
 Ein Prozentwert, berechnet wie bei einem Bewerbermanagement-System. Details auf der Seite [ATS-Bewertung](ATS-Bewertung).

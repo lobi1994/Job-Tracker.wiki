@@ -1,5 +1,7 @@
 # Careerway
 
+[English version](Home-EN)
+
 Careerway ist ein persönlicher Bewerbungs-Tracker. Die Daten liegen in deiner eigenen Google-Tabelle, bedient wird alles über eine Web-App für Handy, Tablet und Desktop.
 
 [Live-Demo mit erfundenen Daten](https://lobi1994.github.io/Job-Tracker/#demo) | [Geführte Tour](https://lobi1994.github.io/Job-Tracker/#tour) | [Quellcode](https://github.com/lobi1994/Job-Tracker)
@@ -15,9 +17,10 @@ Alle Screenshots zeigen erfundene Beispieldaten.
 2. [Funktionen](Funktionen): Was die App heute kann, mit Screenshots.
 3. [Architektur](Architektur): Wie die Teile zusammenspielen.
 4. [Entscheidungen](Entscheidungen): Warum es so gebaut ist und nicht anders.
-5. [ATS-Bewertung](ATS-Bewertung): Wie der Prozentwert „CV passt“ berechnet wird.
-6. [Sicherheit und Datenschutz](Sicherheit-und-Datenschutz)
-7. [Einrichtung, Versionen und Ausblick](Einrichtung-Versionen-Ausblick)
+5. [Lessons learned](Lessons-learned): Was ich früher festlegen würde.
+6. [ATS-Bewertung](ATS-Bewertung): Wie der Prozentwert „CV passt“ berechnet wird.
+7. [Sicherheit und Datenschutz](Sicherheit-und-Datenschutz)
+8. [Einrichtung, Versionen und Ausblick](Einrichtung-Versionen-Ausblick)
 
 ## Die Idee in drei Sätzen
 

@@ -15,7 +15,7 @@ Company, role, location, salary, channel or portal, notes, several interviews wi
 
 ## Saving a job posting
 
-The iOS shortcut "Job speichern" stores the full text of a posting from Safari or LinkedIn into the sheet. It creates the job if needed and warns about duplicates.
+The iOS shortcut "Job speichern" stores the full text of a posting from Safari or LinkedIn into the sheet. It creates the job if needed and warns about duplicates. If an existing job lacks company or role, it fills them in from the page. Your own entries stay.
 
 ## Reading the posting in sections
 
